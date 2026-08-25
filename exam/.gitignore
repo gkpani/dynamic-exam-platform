@@ -1,0 +1,16 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+env/
+
+# Local SQLite Database
+*.sqlite3
+
+# Environment variables & secrets
+.env
+
+# VS Code settings
+.vscode/
